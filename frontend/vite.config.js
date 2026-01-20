@@ -9,5 +9,10 @@ export default defineConfig({
   },
   resolve: {
     dedupe: ['react', 'react-dom', '@apollo/client'],
+   
+  server: {
+      port: 5174,
+      strictPort: true, // fail instead of switching ports
+    }
   },
 })

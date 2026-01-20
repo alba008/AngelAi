@@ -94,12 +94,14 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # ---- CORS / CSRF
 # NOTE: env var must be CORS_ALLOWED_ORIGINS (plural)
-CORS_ALLOWED_ORIGINS = [  "http://localhost:5174", ]
+CORS_ALLOWED_ORIGINS = [  "http://localhost:5174", "http://localhost:5173",
+ ]
 
 CORS_ALLOW_CREDENTIALS = True
 
 # Required when frontend origin differs from backend origin
-CSRF_TRUSTED_ORIGINS = ["http://localhost:5174",]
+CSRF_TRUSTED_ORIGINS = ["http://localhost:5174", "http://localhost:5173",
+]
 
 
 # If you ever serve frontend on http and want cookies to work, keep default Samesite=Lax.
